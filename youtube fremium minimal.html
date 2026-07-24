@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>YouTube Fremium Minimal</title>
+    <style>
+      body{
+        background:#121212;
+      }
+    </style>
+  </head>
+  <body>
+    <iframe id="mainframe" style="width:90vw;height:90vh"></iframe>
+    <script>
+      let id = prompt("Enter Video ID:");
+      document.getElementById("mainframe").src = "https://www.youtube-nocookie.com/embed/" + id;
+    </script>
+  </body>
+</html>
